@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motor de Busca em Documentos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Motor de Busca em Documentos</h1>
+      <p class="subtitle">Pesquise palavras ou trechos em arquivos TXT usando algoritmos de Substring Search.</p>
+
+      <form id="searchForm">
+        <label for="document">Upload do arquivo TXT</label>
+        <input type="file" id="document" name="document" accept=".txt" required />
+
+        <label for="algorithm">Seleção do algoritmo</label>
+        <select id="algorithm" name="algorithm" required>
+          <option value="naive">Força Bruta / Naive</option>
+          <option value="rabinKarp">Rabin-Karp</option>
+          <option value="kmp">KMP</option>
+          <option value="boyerMoore">Boyer-Moore</option>
+        </select>
+
+        <label for="pattern">Campo de busca</label>
+        <input type="text" id="pattern" name="pattern" placeholder="Digite a palavra ou trecho" required />
+
+        <button type="submit">Pesquisar</button>
+      </form>
+    </section>
+
+    <section class="card results-card">
+      <h2>Área de resultados</h2>
+      <div id="status" class="status">Aguardando pesquisa...</div>
+      <div class="grid">
+        <div><strong>Encontrado?</strong><span id="found">-</span></div>
+        <div><strong>Tempo (ms)</strong><span id="time">-</span></div>
+        <div><strong>Ocorrências</strong><span id="occurrences">-</span></div>
+        <div><strong>N</strong><span id="textSize">-</span></div>
+        <div><strong>M</strong><span id="patternSize">-</span></div>
+      </div>
+      <h3>Posições encontradas</h3>
+      <pre id="positions">[]</pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+Motor de Busca em Documentos - Arquivo Pequeno de Teste
+
+Este arquivo serve para testar o funcionamento básico dos algoritmos.
+A palavra bateria aparece algumas vezes para validar número de ocorrências.
+A palavra algoritmo aparece em frases diferentes.
+
+Teste com termos simples:
+- bateria
+- algoritmo
+- busca
+- acentuação
+
+Frase com trecho repetido:
+O motor de busca encontrou o padrão no texto.
+O motor de busca encontrou o padrão no texto.
+O motor de busca encontrou o padrão no texto.
+
+Também temos palavras com acentuação: coração, informação, programação, ação, observabilidade.
+Fim do arquivo pequeno.

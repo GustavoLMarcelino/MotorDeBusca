@@ -1,0 +1,38 @@
+# Termos para testar
+
+## 01_teste_pequeno.txt
+bateria
+algoritmo
+motor de busca
+observabilidade
+coração
+
+## 02_lusiadas_amostra_teste.txt
+mar
+navegadores
+capitão
+viagem
+rota
+
+## 03_catedral_bazar_amostra_teste.txt
+software
+bazar
+catedral
+código aberto
+depuração
+colaboração
+
+## 04_dom_casmurro_amostra_teste.txt
+narrador
+memória
+personagem
+dúvida
+casa antiga
+
+## 05_biblia_teste_grande.txt
+luz
+caminho
+promessa
+telemetria
+algoritmo
+observabilidade
