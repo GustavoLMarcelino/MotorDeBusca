@@ -64,7 +64,7 @@ Em textos naturais, costuma ser muito eficiente.
 ```text
 motor-busca-docs/
 ├── docs/
-│   └── roteiro-video.md
+│   └── uso_ia.md
 ├── grafana/
 │   ├── dashboards/
 │   │   └── motor-busca-dashboard.json
